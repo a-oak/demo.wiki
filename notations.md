@@ -17,21 +17,27 @@
 
  ```js
   new webpack.optimize.CommonsChunkPlugin('common', 'common.js'),
- ```
+```
 
 3. 不识别的后缀在`resolve.extensions`选项里面添加。
 
-4. 引用不到的第三方库，在`resolve.modulesDirectories`选项添加。虽然
-   `resolve.root`可以让你方便的引用目录下的文件。但是这个东西和webpack的
-   Hot Module Replacement功能冲突（检测hot reload的时候，会忽略掉库文
-   件的引用）。这个问题我找了好久才找到原因。所以，不要使用
-   resolve.root。
+4. 引用不到的第三方库，在`resolve.modulesDirectories`选项添加。可以把
+   代码的根目录加到里面去。
+
+   ***注意！！***虽然`resolve.root`也可以让你方便的引用目录下的文件()。
+   但是这个东西和webpack的Hot Module Replacement功能冲突。这个问题我找
+   了好久才定位到这里，估计是个bug。总之，不要使用`resolve.root`。
 
 5. entry中的这种选项
-   `webpack-dev-server/client?http://localhost:8080`实质上代表的就是
-   webpack-dev-server这个模块下client子模块。问号及其后面的在脚本中用
-   如下的变量引用`__resourceQuery`。这个问题一开始也困扰我好久，看不懂
-   这个entry是什么鬼。其实就是一个被自动挂载启动的模块，参数通过?传递。
+
+   ```js
+webpack-dev-server/client?http://localhost:8080
+```
+
+   实质上代表的就是webpack-dev-server这个模块下client子模块。问号及其
+   后面的在脚本中用如下的变量引用`__resourceQuery`。这个问题一开始也困
+   扰我好久，看不懂这个entry是什么鬼。其实就是一个被自动挂载启动的模块，
+   参数通过?传递。
 
 6. 模块加载的时候，尽量使用AMD的风格，异步加载。这样子，webpack会对代
    码进行code splitting。
@@ -62,4 +68,4 @@ require(['module'],function(module){})
     dest: 'app',
     ext: '.js'
 }]
- ```
+```

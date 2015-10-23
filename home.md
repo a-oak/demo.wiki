@@ -10,6 +10,7 @@
   * [[项目概述](proj)](#项目概述proj)
   * [[知识库](knowledge)](#知识库knowledge)
 * [入门书籍资料](#入门书籍资料)
+* [[开发相关的坑](notations)]
 
 <!-- toc stop -->
 

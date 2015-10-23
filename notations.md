@@ -38,7 +38,8 @@
 
 # babel
 1. 设定多个文件编译的时候，利用grunt的expand功能。
-  ```json
+
+```json
   files: [{
     expand: true,
     cwd: 'app',
@@ -46,4 +47,4 @@
     dest: 'app',
     ext: '.js'
 	}]
-  ```
+```

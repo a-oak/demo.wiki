@@ -24,9 +24,9 @@
 4. 引用不到的第三方库，在`resolve.modulesDirectories`选项添加。可以把
    代码的根目录加到里面去。
 
-   ***注意！！***虽然`resolve.root`也可以让你方便的引用目录下的文件()。
-   但是这个东西和webpack的Hot Module Replacement功能冲突。这个问题我找
-   了好久才定位到这里，估计是个bug。总之，不要使用`resolve.root`。
+   ***注意！！***虽然`resolve.root`也可以让你方便的引用目录下的文件。
+   但是必须用绝对路径。否则和webpack的Hot Module Replacement功能冲突。
+   这个问题我找了好久才定位到这里，估计是个bug。
 
 5. entry中的这种选项
 

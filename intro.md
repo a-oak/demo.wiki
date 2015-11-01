@@ -1,99 +1,160 @@
 新手导引
 =============
 
+由于有大调整，所以导引也更新了。另外，技术团队管理也有我来执行。
+
+
 
 
 <!-- toc -->
 
-* [所有书籍](#所有书籍)
-* [加入前必会](#加入前必会)
-* [刚加入后的学习（自学，有期限）](#刚加入后的学习自学有期限)
-* [新手任务](#新手任务)
-* [项目演练](#项目演练)
+* [书籍资料](#书籍资料)
+* [stage 1](#stage-1)
+  * [预备知识](#预备知识)
+  * [HTML/JS/CSS入门  4](#htmljscss入门-4)
+  * [Node.js  0](#nodejs-0)
+  * [mongodb 2](#mongodb-2)
+  * [express4  2](#express4-2)
+  * [ES6  5](#es6-5)
+  * [react  1](#react-1)
+  * [react-router 1](#react-router-1)
+  * [Altjs 1](#altjs-1)
+  * [Mongorito 1](#mongorito-1)
+* [stage 2](#stage-2)
+  * [前端](#前端)
+  * [后端](#后端)
+  * [全栈](#全栈)
 * [导师](#导师)
 
 <!-- toc stop -->
 
 
-# 所有书籍
+
+# 书籍资料
 链接：http://share.weiyun.com/2dce839b4b216c08d80f8086e1c5dafa （密码：f4zq）
 
-# 加入前必会
-***重点参看*** _node新手书籍.zip_
-- 一起学Node上面的例子实现一遍
-- 搞懂一下概念：
-  - 路由
-  - 数据库
-  - ejs模板
-  - 中间件
+# stage 1
 
-# 刚加入后的学习（自学，有期限）
-参看本项目的代码。
+这个阶段指还不能够实际写代码，需要学习的阶段。这个阶段随着项目发展会逐
+渐更新。也就意味着项目加入进来的门槛不断提高。
 
-***任务时间： 1周***
+目前的策略是我跟进每个人的进度。并对这个阶段的学习量进行总结。不断调整。
 
-- git命令 （参考书籍：ProGit）
-  - git add .
-  - git commit -m "xxx"
-  - git commit -a -m "xxx"
-  - git fetch -p
-  - git pull
-  - git checkout -b feature-1 -t origin/feature-1
-  - git merge feature-1 --no-ff
-  - git push
-  - git reset HEAD --hard (危险)
-  - git mergetool
-- 开发流程
-  - [workflow](workflow)
-- 开发规范（近期会更新：分为编码规范和提交规范）
-  - [conventions](conventions)
-- 获取demo项目本地运行成功
-- 理解demo项目中services里面内容
-- 参看项目结构
-  - [proj](proj)
-- 理解module的概念
-  - 参看本地的node_modules内容。
-  - 上网查看node.js的包管理。熟悉基本的npm的一些概念。
+注意，虽然网址内容比较多。但是只需要掌握要求的概念即可。其他的内容，在
+实践中不断学习。每个人都腾出一点个人时间，安排自己的学习。
 
-# 新手任务
+每个我评估了大体需要时间（天数）。大家心里有个数，东西虽然看起来多，但
+实际上没那么多。
 
-本科生只需要做第一个任务。研究生两个都做，第二个达不到要求，则先按照本科生来对待。
+## 预备知识
 
-***所有事项在确认导师后开展***
+- 文件编码格式。utf-8之类的。会用编辑器查看文件，修改文件编码。
+- git的使用。能够在自己的github上提交代码。
 
-- 在现有demo项目上，开设practise issue。开设practise-xxx分支。在上面工
-  作。结束后分支删除。
+## HTML/JS/CSS入门  4
+资料：
+- http://www.w3school.com.cn/
 
-- 第一次任务主要是熟悉引擎用法。
-  实现功能如下：
-  ***商品展示***
-  - 新建页面：展示商品图片和信息
-  - 新建模型：商品
-  - 新建路由：商品路由
-  - 后端功能：编辑商品信息
-  - 使用grunt检查代码 （近期马上可用）
-  - 写好模型路由的单元测试（规划中）
+w3cschool上的内容看一遍。需要掌握如下概念：
+- HTML表单部分
+- 了解DOM
+- js基本语法
+- CSS风格控制
+- jQuery的简单使用
 
-- 第二次任务，较为深入的熟悉一些内容：
-  实现功能如下：
-  ***用户邮箱注册简化版流程***
-  - 新建页面：填入邮箱和密码即可注册、登陆。
-  - 新建模型：用户。
-  - 新建路由：只有登陆后才能进入用户中心。可以修改一些基本信息。
-  - 登陆后功能：给自己发邮件。（需要做发送间隔检查，发送邮件功能，参与ligle.util库）
-  - 使用grunt检查代码 （近期马上可用）
-  - 写好模型路由的单元测试（规划中）
+## Node.js  0
+注意，基本的语言已经在上一节里学会了。
 
-- 导师负责检查代码是否合格。但以上的大部分内容，请自行主动完成。导师只
-  负责解决引擎用法的相关问题，以及提供必要的资料。
+资料：
+- http://www.nodebeginner.org/index-zh-cn.html
 
-# 项目演练
+要求：
+- 能够安装node.js
+- 会使用npm安装包
 
-接单做实际项目。有报酬。（具体参见朱学长规划）
+## mongodb 2
+资料：
+- https://docs.mongodb.org/getting-started/node/
+
+要求：
+- 安装好mongodb，运行起来。
+- 可以简单的使用查询功能。
+- 可以简单的写程序，执行查询mongodb的操作。
+
+
+## express4  2
+资料：
+- http://www.cnblogs.com/Darren_code/p/express4.html
+- http://expressjs.com/ 的GetStarted和Guide部分。
+
+要求理解：
+- 路由
+- 模板
+
+## ES6  5
+资料
+- http://es6.ruanyifeng.com/
+
+要求理解：
+- generator，异步方式 Promise, co执行器, async/await
+- decorator
+
+## react  1
+资料
+- http://www.ruanyifeng.com/blog/2015/03/react.html
+
+要求：
+- 熟悉react的写法。简单弄明白例子。
+
+## react-router 1
+资料：
+- https://github.com/rackt/react-router
+
+要求：
+- 试验一下示例代码。了解即可。
+
+## Altjs 1
+资料：
+- http://alt.js.org/guide/
+- https://github.com/goatslacker/alt-tutorial
+
+要求理解：
+- Action, Store, Component分别是什么。
+- 前端到底是如何写的。
+
+
+## Mongorito 1
+资料：
+- http://mongorito.com/ 的quickstart和guide。
+
+要求：
+- 最少看完和试验quickstart。
+
+
+# stage 2
+
+注意，虽然没有写需要学什么，其实有很多东西，按需来学习。比较重要的有：
+- webpack
+- grunt
+以上两个，基本都要把文档读完。
+
+## 前端
+安排前端的某个组件的书写。
+- 参见basic的写法。
+- 使用静态json来mock后端接口。
+- 辅助单元测试。
+
+## 后端
+某个功能api的书写。
+- 模型的单元测试
+- api的测试
+
+## 全栈
+按照功能前后端一起开发。前端就无需mock了。
 
 # 导师
 具备如下资格：（导师有每月固定收益或相应的债券期权）
 
-1. 可以独立承接展示站、为引擎能做一些扩展。（本科生导师）
-2. 可以参与引擎重要模块开发、提供引擎工具链支撑。（研究生导师）
-3. 可以参与引擎设计、独立框架开发、解决技术升级、性能问题。（项目组核心）
+1. 可以独立承接展示站、为框架能做一些扩展。（本科生导师）
+2. 可以参与框架重要模块开发、提供框架工具链支撑。（研究生导师）
+3. 可以参与框架开发、解决技术升级、性能问题。（项目组核心）
